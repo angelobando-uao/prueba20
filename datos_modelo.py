@@ -18,7 +18,7 @@ EXTRACT_DIR = os.environ.get(
   'DATASET_EXTRACT_DIR', os.path.join(BASE_DIR, 'dataset_extraido')
 )
 MODEL_PATH = os.environ.get(
-  'MODEL_PATH', os.path.join(BASE_DIR, 'best_pneumonia_vgg16.keras')
+  'MODEL_PATH', os.path.join(BASE_DIR, 'modelo.h5')
 )
 IMG_SIZE = (224, 224)
 IMG_SHAPE = (*IMG_SIZE, 3)
