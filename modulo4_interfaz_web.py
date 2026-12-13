@@ -139,7 +139,7 @@ def generar_reporte_pdf(
   pdf.cell(
     0,
     6,
-    'Sistema de Vision Artificial - Deteccion de Neumonia Toracica (VGG16 +'
+    'Sistema de Vision Artificial - Deteccion de Neumonia Toraxica (VGG16 +'
     ' Grad-CAM)',
     ln=True,
   )
